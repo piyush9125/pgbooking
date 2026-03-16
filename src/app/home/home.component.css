@@ -1,0 +1,109 @@
+.hero-section{
+
+padding:60px;
+background:linear-gradient(to right,#f8f9ff,#ffffff);
+
+}
+
+.hero-text h1{
+
+font-size:45px;
+font-weight:bold;
+color:#2c2c2c;
+
+}
+
+.highlight{
+
+color:#ff6b00;
+
+}
+
+.subtext{
+
+margin-top:15px;
+font-size:18px;
+color:#555;
+
+}
+
+/* Features */
+
+.features{
+
+display:flex;
+gap:40px;
+margin-top:30px;
+
+}
+
+.feature{
+
+text-align:center;
+
+}
+
+.feature i{
+
+font-size:30px;
+color:#ff6b00;
+
+}
+
+.feature p{
+
+margin-top:5px;
+font-weight:500;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+margin-top:30px;
+
+}
+
+.btn-login{
+
+background:#ff6b00;
+color:white;
+padding:12px 30px;
+border-radius:30px;
+margin-right:10px;
+
+}
+
+.btn-register{
+
+border:2px solid #333;
+padding:12px 30px;
+border-radius:30px;
+
+}
+
+.btn-login:hover{
+
+background:#e65c00;
+
+}
+
+/* Note */
+
+.note{
+
+margin-top:20px;
+color:#ff6b00;
+
+}
+
+/* Image */
+
+.hero-img{
+
+width:90%;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}

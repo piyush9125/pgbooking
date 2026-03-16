@@ -1,0 +1,76 @@
+/* Page background */
+
+body{
+background: linear-gradient(135deg,#4e54c8,#8f94fb);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Login card */
+
+.card{
+border:none;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+/* Hover animation */
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Card title */
+
+.card h3{
+font-weight:bold;
+color:#4e54c8;
+}
+
+/* Input fields */
+
+.form-control{
+border-radius:8px;
+padding:10px;
+transition:0.3s;
+}
+
+/* Input focus */
+
+.form-control:focus{
+background:#e65c00;
+box-shadow:0 0 5px rgba(78,84,200,0.5);
+}
+
+/* Login button */
+
+.btn-primary{
+background:#e65c00;
+border:none;
+border-radius:8px;
+padding:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+/* Button hover */
+
+.btn-primary:hover{
+background:#e65c00;
+transform:scale(1.02);
+}
+
+/* Icon spacing */
+
+.input-group-text{
+background:white;
+border-right:none;
+}
+
+.input-group .form-control{
+border-left:none;
+}
